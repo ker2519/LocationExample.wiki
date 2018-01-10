@@ -14,3 +14,5 @@ locationB.setLongitude(lngB);
 
 float distance = locationA.distanceTo(locationB);
 ```
+
+Reference : [https://stackoverflow.com/questions/8049612/calculating-distance-between-two-geographic-locations](https://stackoverflow.com/questions/8049612/calculating-distance-between-two-geographic-locations)
